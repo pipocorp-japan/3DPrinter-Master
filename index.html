@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3Dプリンター ツールリンク集</title>
+    <!-- Tailwind CSS CDNをロード -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* フォント設定 (Interをベースに、日本語は標準のシステムフォントを使用) */
+        :root {
+            font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+        }
+        /* スクロールバーの非表示（モバイルビューを意識） */
+        body {
+            -ms-overflow-style: none; /* IE and Edge */
+            scrollbar-width: none; /* Firefox */
+        }
+        body::-webkit-scrollbar {
+            display: none; /* Chrome, Safari, Opera */
+        }
+    </style>
+</head>
+<body class="bg-gray-50 min-h-screen p-4 md:p-8">
+    
+    <div class="max-w-3xl mx-auto">
+        
+        <!-- ヘッダーエリア -->
+        <header class="text-center mb-10">
+            <h1 class="text-4xl font-extrabold text-teal-600 mb-2 tracking-tight">
+                🖨️ 3Dプリンター 制作フロー
+            </h1>
+            <p class="text-gray-500 text-lg">
+                モデル作成から印刷までの必須ツールと便利なアイテム
+            </p>
+        </header>
+
+        <!-- リンクカードコンテナ -->
+        <div class="space-y-6">
+
+            <!-- カード 1: 3Dモデル作成 (TinkerCAD) -->
+            <a href="https://tinkercad.com/dashboard" target="_blank" class="block">
+                <div class="bg-white p-5 rounded-xl shadow-lg hover:shadow-xl transition duration-300 transform hover:scale-[1.01] border-l-4 border-teal-500">
+                    <div class="flex items-center space-x-4">
+                        <span class="text-4xl">🎨</span>
+                        <div>
+                            <h2 class="text-xl font-bold text-gray-800">3Dモデル作成 (TinkerCAD)</h2>
+                            <p class="text-sm text-gray-500">簡単に3Dデザインを作成。まずはここから！</p>
+                            <span class="text-xs text-red-500 font-semibold mt-1 inline-block">※要ログイン</span>
+                            <p class="text-xs text-teal-600 mt-1 truncate">tinkercad.com/dashboard</p>
+                        </div>
+                    </div>
+                </div>
+            </a>
+
+            <!-- カード 2: 印刷ファイル作成 (CrealityCloud) -->
+            <a href="https://www.crealitycloud.com/" target="_blank" class="block">
+                <div class="bg-white p-5 rounded-xl shadow-lg hover:shadow-xl transition duration-300 transform hover:scale-[1.01] border-l-4 border-teal-500">
+                    <div class="flex items-center space-x-4">
+                        <span class="text-4xl">☁️</span>
+                        <div>
+                            <h2 class="text-xl font-bold text-gray-800">印刷ファイル作成 (Creality Cloud)</h2>
+                            <p class="text-sm text-gray-500">モデルをスライスし、プリンター用のG-codeファイルを作成。</p>
+                            <span class="text-xs text-red-500 font-semibold mt-1 inline-block">※要ログイン</span>
+                            <p class="text-xs text-teal-600 mt-1 truncate">crealitycloud.com</p>
+                        </div>
+                    </div>
+                </div>
+            </a>
+
+            <!-- 区切り線: 便利ツールセクション -->
+            <div class="py-4">
+                <h3 class="text-center text-gray-500 font-semibold text-sm uppercase tracking-wider">
+                    — 便利・変換ツール —
+                </h3>
+            </div>
+
+
+            <!-- カード 3: 印刷ファイル変換 (ZipTool) -->
+            <a href="https://www.icloud.com/shortcuts/da216c5c52d94d2facbe14a7a7baefe2" target="_blank" class="block">
+                <div class="bg-white p-5 rounded-xl shadow-lg hover:shadow-xl transition duration-300 transform hover:scale-[1.01] border-l-4 border-indigo-400">
+                    <div class="flex items-center space-x-4">
+                        <span class="text-4xl">⚡</span>
+                        <div>
+                            <h2 class="text-xl font-bold text-gray-800">印刷ファイル変換 (ZipTool)</h2>
+                            <p class="text-sm text-gray-500">iCloudショートカットで、ファイルをプリンターが読める形式に変換！</p>
+                            <span class="text-xs text-indigo-600 mt-1 inline-block">iCloud ショートカット</span>
+                            <p class="text-xs text-indigo-400 mt-1 truncate">icloud.com/shortcuts/...</p>
+                        </div>
+                    </div>
+                </div>
+            </a>
+            
+            <!-- カード 4: 3Dファイル変換 (ImageToSTL) -->
+            <a href="https://imagetostl.com/" target="_blank" class="block">
+                <div class="bg-white p-5 rounded-xl shadow-lg hover:shadow-xl transition duration-300 transform hover:scale-[1.01] border-l-4 border-indigo-400">
+                    <div class="flex items-center space-x-4">
+                        <span class="text-4xl">🖼️</span>
+                        <div>
+                            <h2 class="text-xl font-bold text-gray-800">2D画像から3Dへ (ImageToSTL)</h2>
+                            <p class="text-sm text-gray-500">画像ファイルを立体的なSTL形式に自動変換できるツール。</p>
+                            <span class="text-xs text-indigo-600 mt-1 inline-block">ブラウザで完結</span>
+                            <p class="text-xs text-indigo-400 mt-1 truncate">imagetostl.com</p>
+                        </div>
+                    </div>
+                </div>
+            </a>
+
+            <!-- カード 5: USBメモリー変換アダプター (ダイソーOTG) -->
+            <a href="https://jp.daisonet.com/products/4549131598858?srsltid=AfmBOoqrrmj9kjc1kvw66VCny44MYiptM0TGoz0_g7YAieZZ62oygX7" target="_blank" class="block">
+                <div class="bg-white p-5 rounded-xl shadow-lg hover:shadow-xl transition duration-300 transform hover:scale-[1.01] border-l-4 border-red-400">
+                    <div class="flex items-center space-x-4">
+                        <span class="text-4xl">🔗</span>
+                        <div>
+                            <h2 class="text-xl font-bold text-gray-800">USBメモリー接続アダプター</h2>
+                            <p class="text-sm text-gray-500">プリンターのUSBをiPad/スマホで使うための変換アダプター。</p>
+                            <span class="text-xs text-red-600 mt-1 inline-block">ダイソー OTG (¥110)</span>
+                            <p class="text-xs text-red-400 mt-1 truncate">daisonet.com/products/...</p>
+                        </div>
+                    </div>
+                </div>
+            </a>
+
+        </div>
+
+        <!-- フッター/メモエリア -->
+        <footer class="mt-12 pt-6 border-t border-gray-200 text-center">
+            <p class="text-gray-400 text-sm mb-1">
+                このリンク集は、<span class="font-bold">学校での3Dプリンティングを円滑にするために</span>作成されました。
+                各ツールは自己責任で利用してください。
+            </p>
+            <p class="text-teal-600 text-sm font-semibold">
+                ツールの使い方で困ったことがあれば、佐藤 悠に気軽に聞いてください！
+            </p>
+        </footer>
+        
+    </div>
+</body>
+</html>
